@@ -22,11 +22,11 @@ Full-Stack Engineer and NLP researcher. I don't stick to one stack — TypeScrip
 | Project | What it solves | Stack |
 |---|---|---|
 | [AuthProject](https://github.com/aarogyaojha/AuthProject) | Production auth monorepo — cryptographic OTP, refresh token rotation, forensic audit logging, Centralized Truth Swagger so API docs never drift from implementation | NestJS · Prisma · PostgreSQL · Next.js 15 · Docker |
-| [Real Estate Listing Engine](https://github.com/aarogyaojha/real-estate-listing) | Multi-role property platform with admin field-level sanitization and TanStack Query optimistic UI — built to prevent sensitive field leakage across roles | NestJS · Prisma · Next.js · PostgreSQL · Docker |
+| [TrackIt](https://github.com/aarogyaojha/TrackIt) | Multi-tenant ticketing/status-tracking SaaS for service businesses — per-org data isolation, tiered subscription plans, JWT + rotating refresh-cookie auth, RBAC, multi-tier rate limiting, QR-based no-login customer tracking | NestJS · MongoDB · Next.js · Turborepo · Docker Compose · Jest |
 | [RateLane](https://github.com/aarogyaojha/ratelane) | Shipping rate comparison platform — capability-based carrier architecture so adding FedEx never touches UPS code, JWT auth, RBAC admin dashboard, UPS API v2409 integration | NestJS · Prisma · PostgreSQL · Next.js · Docker · Swagger |
+| [Subtitle Generator](https://github.com/aarogyaojha/subtitle-generator) | Open-source AI subtitle pipeline for low-resource languages (Nepali, Japanese) — fixes silence hallucination, chunk-boundary duplication, and noise dropouts; runs on a 4GB consumer GPU | Python · faster-whisper · Silero VAD · pyannote.audio · PyTorch |
 | [Aura](https://github.com/aarogyaojha/Aura) | Anonymous social platform — multi-service Docker Compose, Python ML content moderation running as its own service, GitHub Actions CI/CD | Node.js · Python · Docker Compose · GitHub Actions |
 | [Cross-Domain Sentiment Analysis](https://github.com/aarogyaojha/sentiment_analysis) | Benchmarked TF-IDF vs. DistilBERT on Twitter→IMDB transfer — found that DistilBERT's in-domain advantage collapses under domain shift, with classical baselines holding competitive under distribution change | Python · DistilBERT · PyTorch · Scikit-learn · Pandas |
-| [Aero UI](https://component-library-ashy.vercel.app) | Open-source React component library — Storybook 8, Vitest unit tests, Radix UI primitives, custom CLI for scaffolding components into any project | Next.js 15 · TypeScript · Tailwind CSS v4 · Radix UI |
 
 ---
 
@@ -36,8 +36,7 @@ Full-Stack Engineer and NLP researcher. I don't stick to one stack — TypeScrip
 |---|---|---|---|
 | Associate Software Developer | [Conceptual Frame](https://conceptualframe.com) | Apr 2026 – present | PHP, Laravel, system architecture, full-stack |
 | Junior Full Stack Engineer | [Ryyft](https://ryyft.com) | Nov 2025 – Apr 2026 | NestJS, Next.js, PostgreSQL, ML integration |
-| Full Stack Developer Intern | [Abblor Tech](https://www.abblor.com) | Jul 2024 – Mar 2025 | Angular, REST APIs, backend data analysis |
-
+| Full Stack Developer Intern | [Abblor Tech](https://www.abblor.com) | Jul 2024 – Feb 2025 | Angular, REST APIs, backend data analysis |
 ---
 
 ## Stack
